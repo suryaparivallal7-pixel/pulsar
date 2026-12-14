@@ -1,0 +1,498 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #080808;
+}
+
+.logo {
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.book-btn,
+.hero button,
+.bike-card button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+
+.hero {
+    width: 100%;
+    height: 550px;
+
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(0,0,0,0.85),
+            rgba(0,0,0,0.1)
+        ),
+        url("images/NS.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 7%;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    color: red;
+    font-weight: bold;
+}
+
+
+.bikes {
+    text-align: center;
+    padding: 60px 7%;
+}
+
+.bikes h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.bike-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+
+.bike-card {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.bike-card {
+    background: #222;
+    padding: 20px;
+    border-radius: 12px;
+    width: 300px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.bike-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    display: block;
+}
+.bike-card button {
+    margin-top: auto;
+}
+
+
+.bike-card h3 {
+    margin: 15px 0;
+    font-size: 25px;
+}
+
+.bike-card p {
+    margin-bottom: 20px;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 25px;
+}
+
+.booking {
+    background: #1c1c1c;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.booking h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.booking p {
+    margin-bottom: 25px;
+}
+
+.booking form {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.booking input,
+.booking select {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+.booking button {
+    padding: 15px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.booking button:hover {
+    background: darkred;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 70px 7%;
+    background: #151515;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-content h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.about-content button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .about {
+        flex-direction: column;
+    }
+}
+
+.contact {
+    background: #111;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: red;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    background: #222;
+    max-width: 500px;
+    margin: 30px auto 0;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+.menu-btn {
+    display: none;
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .bike-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bike-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.menu-btn {
+    display: none;
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .bike-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bike-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.menu-btn {
+    display: none;
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .bike-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bike-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.menu-btn {
+    display: none;
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .bike-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bike-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
